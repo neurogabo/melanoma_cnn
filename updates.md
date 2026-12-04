@@ -2,7 +2,7 @@
 
 Repositorio: [neurogabo/melanoma_cnn](https://github.com/neurogabo/melanoma_cnn). Público. Rama predeterminada: `main`.
 
-**Revisión del 2026-12-03 05:59:18, America/Mexico_City: no hubo actualizaciones**. Cobertura **completa** del intervalo desde 2026-12-02 05:58:13 America/Mexico_City. Se conserva el último resumen sustantivo y sus pendientes. La publicación anterior, que solo modificó updates.md, se excluye como novedad.
+**Revisión del 2026-12-04 06:05:27, America/Mexico_City: no hubo actualizaciones**. Cobertura **completa** del intervalo desde 2026-12-03 05:59:18 America/Mexico_City. Se conserva el último resumen sustantivo y sus pendientes. La publicación anterior, que solo modificó updates.md, se excluye como novedad.
 
 ## Estado actual y punto para retomar
 
@@ -48,7 +48,7 @@ Las afirmaciones de validación, despliegue o actividad externa conservan el alc
 
 | Rama | Commit auditado |
 | --- | --- |
-| `main` (predeterminada) | [65627dfd0b](https://github.com/neurogabo/melanoma_cnn/tree/65627dfd0be16d8ea5fef9256d5d48c5f5712393) |
+| `main` (predeterminada) | [03d53123de](https://github.com/neurogabo/melanoma_cnn/tree/03d53123de5c66c37cd7b5db617d8f33a988422f) |
 
 El commit anterior del informe se incluye como referencia observada, pero no cambia la fecha del último cambio sustantivo. Los resúmenes de ramas conservan su distinción entre trabajo integrado y pendiente.
 
@@ -59,19 +59,19 @@ El commit anterior del informe se incluye como referencia observada, pero no cam
   "schema": "neurogabo-updates/v1",
   "owner": "neurogabo",
   "repo": "melanoma_cnn",
-  "reviewed_at": "2026-12-03T11:59:18.798Z",
+  "reviewed_at": "2026-12-04T12:05:27.162Z",
   "timezone": "America/Mexico_City",
   "coverage": "completa",
   "initial": false,
-  "last_complete_review_at": "2026-12-03T11:59:18.798Z",
+  "last_complete_review_at": "2026-12-04T12:05:27.162Z",
   "last_complete_refs": {
-    "main": "65627dfd0be16d8ea5fef9256d5d48c5f5712393"
+    "main": "03d53123de5c66c37cd7b5db617d8f33a988422f"
   },
   "observed_refs": {
-    "main": "65627dfd0be16d8ea5fef9256d5d48c5f5712393"
+    "main": "03d53123de5c66c37cd7b5db617d8f33a988422f"
   },
   "default_branch": "main",
-  "audited_default_sha": "65627dfd0be16d8ea5fef9256d5d48c5f5712393",
+  "audited_default_sha": "03d53123de5c66c37cd7b5db617d8f33a988422f",
   "last_substantive_commit": "339bd844f1113694fb539457ec5d432159b4b353",
   "last_substantive_commit_at": "2025-04-04T22:44:14Z",
   "events": {
@@ -81,9 +81,9 @@ El commit anterior del informe se incluye como referencia observada, pero no cam
     "workflow_runs": []
   },
   "ignore_report_only_commits": true,
-  "interval_from": "2026-12-02T11:58:13.176Z",
+  "interval_from": "2026-12-03T11:59:18.798Z",
   "report_only_commits_excluded": [
-    "65627dfd0be16d8ea5fef9256d5d48c5f5712393"
+    "03d53123de5c66c37cd7b5db617d8f33a988422f"
   ]
 }
 -->
